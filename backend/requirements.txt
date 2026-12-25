@@ -1,0 +1,9 @@
+# Core runtime dependencies for Termux AI Command Center backend
+# On Termux ARM64: install python-cryptography via `pkg` first and use TUR wheel
+# index for pydantic-core (see termux/setup/bootstrap.sh and docs/TECH_STACK.md).
+
+fastapi>=0.136,<0.170
+uvicorn>=0.34,<0.60
+pydantic>=2.10,<3.0
+websockets>=14.0,<17.0
+httpx>=0.28,<1.0

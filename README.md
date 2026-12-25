@@ -2,7 +2,7 @@
 
 > **A local-first, non-root Android + Web developer workstation powered directly by Termux — no root, no Docker, no cloud server required.**
 
-[![Status](https://img.shields.io/badge/status-Phase%200%20Planning%20Complete-amber)]()
+[![Status](https://img.shields.io/badge/status-Milestone%201%20Complete%20(v0.2.0--m1)-10b981)]()
 [![Target](https://img.shields.io/badge/target-Nothing%20A059%20%7C%20Android%2017-6366f1)]()
 [![Security](https://img.shields.io/badge/bind-127.0.0.1%20loopback%20only-10b981)]()
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -19,7 +19,7 @@
 - [12 Core Modules (Phased Releases)](#12-core-modules-phased-releases)
 - [UI/UX & Design System](#uiux--design-system)
 - [Technology Stack](#technology-stack)
-- [Phase 0 Feasibility Measurements](#phase-0-feasibility-measurements)
+- [Phase 0 & Milestone 1 Measurements](#phase-0-feasibility-measurements)
 - [11-Role Engineering Governance](#11-role-engineering-governance)
 - [Repository Structure](#repository-structure)
 - [Documentation Index](#documentation-index)
@@ -44,12 +44,14 @@ All core workflows — dashboard, interactive terminals, local Git, Python proje
 
 | Phase | Status | Summary |
 |---|---|---|
-| **Phase 0 — Feasibility & Planning** | **Complete (Awaiting Approval)** | Architecture, API contracts, SQLite schema, STRIDE threat model, tech stack, roadmap, feasibility report, and repository scaffold complete. |
-| **Phase 1 — v1.0 MVP (M1–M4)** | Not Started | Production implementation begins after explicit approval of Phase 0 deliverables. |
+| **Phase 0 — Feasibility & Planning** | **Complete** | Architecture, API contracts, SQLite schema, STRIDE threat model, tech stack, roadmap, feasibility report, and repository scaffold complete. |
+| **Milestone 1 (v1.0 MVP)** | **Complete (`v0.2.0-m1`)** | Config & design tokens, SQLite WAL migrations/backups/recovery, auth/pairing/WS tickets, `SecretRedactor`, `PathGuard`, 3-tier `PolicyEngine`, `StructuredCommandRunner`, FastAPI + CLI, Termux bootstrap scripts, `20/20` pytest passing, Bandit `0` medium/high issues, live WS verified (`793 ms` startup, `47.0 MiB` VmRSS on devbox). |
+| **Milestone 2 (v1.0 MVP)** | Next Up | Interactive PTY Manager (`M01`), Logs & Notifications (`M11`), React + Vite + Tailwind v4 Web PWA shell & terminal UI. |
+| **Milestone 3–4 (v1.0 MVP)** | Planned | AI Assistant (`M02`), Git/GitHub (`M03`), Projects (`M04`), Kotlin Jetpack Compose Android Companion App + on-device Nothing A059 verification. |
 | **Phase 2 — v1.5 Dev Tools (M5–M6)** | Planned | Package Manager, Device Monitor, File Manager (+ SAF), API Testing Lab. |
 | **Phase 3 — v2.0 Advanced (M7–M8)** | Planned | Automation Studio, Security Center, Plugin & Extension System. |
 
-> **Verification Note:** No production application code has been written yet. The repository currently contains the complete Phase 0 architectural blueprint, security model, API/DB specifications, feasibility measurements, and modular directory skeleton.
+> **Verification Note:** Milestone 1 backend tests and live loopback WebSocket checks were executed and verified on the Linux `x86_64` devbox. Physical Nothing A059 / Android 17 / Termux ARM64 validation remains a Milestone 4 on-device gate. See [docs/INSTALLATION.md](docs/INSTALLATION.md) for bootstrap and rollback steps.
 
 ---
 

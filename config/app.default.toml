@@ -1,0 +1,54 @@
+# Termux AI Command Center — Default Configuration (Single Source of Truth)
+# User overrides: ~/.config/termux-cc/config.toml (chmod 600)
+# Highest precedence: environment variables (TERMUX_CC_*)
+
+[server]
+host = "127.0.0.1"
+port = 8765
+workers = 1
+max_request_body_bytes = 2097152  # 2 MiB
+allowed_hosts = ["127.0.0.1", "localhost"]
+allowed_origins = [
+  "http://127.0.0.1:8765",
+  "http://localhost:8765",
+  "http://127.0.0.1:5173",
+  "http://localhost:5173",
+]
+
+[storage]
+data_dir = "~/.local/share/termux-cc"
+db_filename = "command_center.db"
+backup_dir = "~/.local/share/termux-cc/backups"
+max_backups = 5
+workspace_roots = ["~/projects"]
+file_preview_max_bytes = 262144  # 256 KiB per page
+
+[security]
+pairing_code_length = 8
+pairing_code_ttl_seconds = 120
+pairing_max_attempts = 5
+pairing_lockout_seconds = 300
+ws_ticket_ttl_seconds = 30
+approval_ttl_seconds = 120
+require_phrase_for_restricted = true
+rate_limit_pair_per_minute = 5
+
+[execution]
+default_timeout_seconds = 60
+max_output_bytes = 524288  # 512 KiB stdout/stderr cap
+max_concurrent_pty_sessions = 4
+pty_buffer_max_bytes = 262144  # 256 KiB rolling ring buffer
+pty_idle_timeout_seconds = 1800  # 30 minutes
+
+[retention]
+audit_logs_max_days = 90
+audit_logs_max_rows = 20000
+notifications_max_days = 30
+notifications_max_rows = 5000
+metric_samples_max_hours = 24
+
+[ai]
+provider = "gemini"
+offline_fallback = true
+redact_before_egress = true
+timeout_seconds = 30

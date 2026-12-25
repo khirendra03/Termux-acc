@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "Termux AI Command Center Design Tokens",
+  "version": "1.0.0",
+  "aesthetic": "linear-raycast-modern-ide",
+  "colors": {
+    "dark": {
+      "canvas": "#09090B",
+      "surface": "#111114",
+      "surfaceElevated": "#18181D",
+      "surfaceHover": "#1F1F26",
+      "border": "#27272E",
+      "borderSubtle": "#1E1E24",
+      "textPrimary": "#F4F4F5",
+      "textSecondary": "#A1A1AA",
+      "textMuted": "#71717A",
+      "accent": "#6366F1",
+      "accentHover": "#818CF8",
+      "accentMuted": "rgba(99, 102, 241, 0.14)",
+      "success": "#10B981",
+      "successMuted": "rgba(16, 185, 129, 0.14)",
+      "warning": "#F59E0B",
+      "warningMuted": "rgba(245, 158, 11, 0.14)",
+      "danger": "#F43F5E",
+      "dangerMuted": "rgba(244, 63, 94, 0.14)",
+      "info": "#38BDF8",
+      "infoMuted": "rgba(56, 189, 248, 0.14)"
+    },
+    "light": {
+      "canvas": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "surfaceElevated": "#F4F4F5",
+      "surfaceHover": "#E4E4E7",
+      "border": "#E4E4E7",
+      "borderSubtle": "#F4F4F5",
+      "textPrimary": "#09090B",
+      "textSecondary": "#52525B",
+      "textMuted": "#71717A",
+      "accent": "#4F46E5",
+      "accentHover": "#4338CA",
+      "accentMuted": "rgba(79, 70, 229, 0.10)",
+      "success": "#059669",
+      "successMuted": "rgba(5, 150, 105, 0.10)",
+      "warning": "#D97706",
+      "warningMuted": "rgba(217, 119, 6, 0.10)",
+      "danger": "#E11D48",
+      "dangerMuted": "rgba(225, 29, 72, 0.10)",
+      "info": "#0284C7",
+      "infoMuted": "rgba(2, 132, 199, 0.10)"
+    }
+  },
+  "policyBadges": {
+    "read_only": { "label": "Read-only", "token": "success" },
+    "controlled": { "label": "Controlled", "token": "warning" },
+    "restricted": { "label": "Restricted", "token": "danger" },
+    "interactive_pty": { "label": "Interactive PTY", "token": "info" }
+  },
+  "typography": {
+    "fontSans": "Inter, ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "fontMono": "'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace",
+    "numericVariant": "tabular-nums"
+  },
+  "spacing": {
+    "touchTargetMinPx": 44,
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32
+  },
+  "radii": {
+    "sm": 6,
+    "md": 10,
+    "lg": 14,
+    "full": 9999
+  }
+}
